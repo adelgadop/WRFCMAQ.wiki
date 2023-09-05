@@ -65,3 +65,9 @@ This procedure will create `GRIBFILE.<>` files.
 ./ungrib.exe
 ```
 
+4. We're going to create the 'met_em' files:
+```
+./metgrid.exe
+```
+
+
