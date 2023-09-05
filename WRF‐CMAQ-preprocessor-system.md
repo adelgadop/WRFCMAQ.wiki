@@ -19,7 +19,7 @@ The Benchmark modeling configuration has the following `namelist.wps`:
  e_we              =  113,                                                      
  s_sn              =   1,                                                       
  e_sn              =  118,                                                      
- geog_data_res = 'nlcd2011_ll_9s',                                              
+ geog_data_res = 'nlcd2011_9s',                                              
  dx = 12000,                                                                    
  dy = 12000,                                                                    
  map_proj = 'lambert',                                                          
