@@ -5,26 +5,21 @@ Megan consists of three parts:
 * **MEGAN** (itself): More sophisticated FORTRAN programs containing the scientific core of MEGAN and the preprocessor for meteorology data and the chemistry mechanism. Every part of MEGAN is its own full FORTRAN program with its run script. At the end, a CMAQ-compatible netCDF file is written.
 
 ## How to compile
-1. Set the correct compiler and library modules (might be different for other IOAPI versions or systems).
-2. compilers/intel/2019.4.243
-3. intelmpi/2019.4.243
-4. hdf5/1.10.5
-5. netcdf/4.7.0
-6. applications/python/3.8
-
-Copy the `mwe_megan.tar` located in the directory `/gpfs/work/M3HOME/models/MEGAN/` to your work directory.
+Create a directory `meganv3.2` in a specific path (`~/WRFCMAQv5.4/UTIL/meganv3.2`). Download the [preprocessor code](https://bai.ess.uci.edu/megan/data-and-code/megan32).
 
 ## **`prepmegan4cmaq`**
-`prepmegan4cmaq` are 4 (5) FORTRAN preprocessors. First, edit the `make_util` file and include the netCDF lib path:
+`MEGAN32_Prep_Code_Jan_2022` has two files (`Makefile` and `make_util`). So, we edit the `Makefile`:
 
 ```
-cd ${your_directory}/mwe_megan/prepmegan4cmaq/src
-vi make_util
+.SUFFIXES: .o .f90                                                                                                  
+                                                                                
+F90     = ifort #$(FC)                                                           
+#LIBS   = -L$(NETCDF_DIR)/lib -lnetcdf                                          
+LIBS    = -L$(NETCDF_DIR)/lib -lnetcdff -lnetcdf                                 
+INCLUDE_MODULES = -I$(NETCDF_DIR)/include                                       
+FFLAGS  = -O3 -Bstatic 
 ```
 
-```
-setenv NETCDF /project/opt/software/netcdf/4.7.0/intel_2019.5/
-```
 Afterward, you should compile 4 submodules of prepmega4cmaq, typing the following commands:
 
 ```
