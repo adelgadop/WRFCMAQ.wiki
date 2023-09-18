@@ -5,7 +5,7 @@ Megan consists of three parts:
 * **src** (itself): More sophisticated FORTRAN programs containing the scientific core of MEGAN and the preprocessor for meteorology data and the chemistry mechanism. Every part of MEGAN is its own full FORTRAN program with its run script. At the end, a CMAQ-compatible netCDF file is written.
 
 ## How to compile
-Create a directory `meganv3.2` in a specific path (`~/WRFCMAQv5.4/UTIL/meganv3.2`). Download the [preprocessor code](https://bai.ess.uci.edu/megan/data-and-code/megan32).
+Create a directory `mwe_megan` in a specific path (`~/WRFCMAQv5.4/UTIL/mwe_megan`). Download the [preprocessor code](https://bai.ess.uci.edu/megan/data-and-code/megan32).
 
 ## **`prepmegan4cmaq`**
 `MEGAN32_Prep_Code_Jan_2022` has two files (`Makefile` and `make_util`). So, we edit the `Makefile`:
