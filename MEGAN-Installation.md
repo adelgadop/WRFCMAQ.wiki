@@ -61,7 +61,7 @@ FFLAGS= -O -Mvect=sse -Mextend -Msecond_underscore -Bstatic_pgi -Mlfs
 #FFLAGS = -O2 -fp-model precise -fpp -132 -mcmodel=large -convert big_endian
 PROGRAM = ioapi2uam
 LIBS =   -L/home/alejandro/BLDLIB/ioapi-3.2/Linux2_x86_64ifort/  -lioapi \
-         -L/opt/comp_ifort_2021/netcdf/lib -lnetcdf -lnetcdff
+         -L/opt/comp_ifort_2021/netcdf/lib -lnetcdff -lnetcdf
 INCLUDE = -I/home/alejandro/BLDLIB/ioapi-3.2/ioapi/fixed_src \
           -I/opt/comp_ifort_2021/netcdf/include
 ```
