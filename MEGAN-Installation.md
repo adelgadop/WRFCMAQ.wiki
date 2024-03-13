@@ -29,7 +29,7 @@ Afterward, you should compile four submodules of `prepmega4cmaq`, typing the fol
 ./make_util prepmegan4cmaq_cantype.x
 ```
 ## **MEGAN_EFP**
-It's Python, there's nothing to do here.
+Review this
 
 ## **MEGAN (CORE)**
 Go to the directory `${yourdirectory}/mwe_megan/megan`. Every program here must be compiled. They all depend on netCDF and IOAPI. Some depend on program-specific includes. We edit the `make_all_programs.scr`:
